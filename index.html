@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="How the GulfWise app, published by Qorvian Labs, handles your information.">
+<title>GulfWise Privacy Policy</title>
+<style>
+  :root {
+    --bg: #fbfaf7; --surface: #ffffff; --text: #17211e; --muted: #55625d;
+    --line: #dfe3df; --accent: #0b5c4a; --accent-soft: #e6f1ed;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1513; --surface: #142019; --text: #e8eeeb; --muted: #a3b1ab;
+      --line: #2a3832; --accent: #6fd0b4; --accent-soft: #16302a;
+    }
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    overflow-wrap: break-word;
+  }
+  a { color: var(--accent); text-underline-offset: 0.15em; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  .skip {
+    position: absolute; left: 1rem; top: -4rem; padding: 0.5rem 0.875rem;
+    background: var(--accent); color: var(--bg); border-radius: 6px; z-index: 1;
+  }
+  .skip:focus { top: 0.75rem; }
+  .wrap { width: min(44rem, 100%); margin-inline: auto; padding-inline: 1.25rem; }
+  .brand { border-bottom: 1px solid var(--line); padding-block: 0.875rem; }
+  .brand p { margin: 0; font-weight: 650; letter-spacing: 0.01em; color: var(--accent); }
+  header.title { padding-block: 2.5rem 1.25rem; }
+  h1 { margin: 0 0 0.5rem; font-size: clamp(1.875rem, 6vw, 2.5rem); line-height: 1.15; letter-spacing: -0.015em; }
+  .meta { margin: 0; color: var(--muted); font-size: 0.9375rem; }
+  h2 {
+    margin: 2.5rem 0 0.625rem; font-size: 1.3125rem; line-height: 1.3;
+    scroll-margin-top: 1rem;
+  }
+  h3 { margin: 1.5rem 0 0.375rem; font-size: 1.0625rem; }
+  p, ul { margin: 0 0 0.875rem; }
+  ul { padding-inline-start: 1.25rem; }
+  li { margin-bottom: 0.375rem; }
+  .summary {
+    background: var(--accent-soft); border-radius: 10px; padding: 1.125rem 1.25rem;
+    margin-bottom: 1.5rem;
+  }
+  .summary h2 { margin-top: 0; font-size: 1.0625rem; }
+  .summary ul { margin-bottom: 0; }
+  nav.toc { border-block: 1px solid var(--line); padding-block: 1rem; margin-block: 1.5rem; font-size: 0.9688rem; }
+  nav.toc h2 { margin: 0 0 0.5rem; font-size: 1rem; }
+  nav.toc ol { margin: 0; padding-inline-start: 1.5rem; columns: 2 15rem; column-gap: 2rem; }
+  nav.toc li { margin-bottom: 0.25rem; break-inside: avoid; }
+  .table { overflow-x: auto; margin-bottom: 1rem; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; min-width: 34rem; font-size: 0.9531rem; line-height: 1.5; }
+  th, td { text-align: start; vertical-align: top; padding: 0.625rem 0.75rem; border-bottom: 1px solid var(--line); }
+  thead th { font-weight: 650; }
+  tbody tr:last-child > * { border-bottom: 0; }
+  footer { margin-top: 3rem; border-top: 1px solid var(--line); padding-block: 1.25rem 2.5rem; color: var(--muted); font-size: 0.9375rem; }
+  footer p { margin: 0; }
+  @media print {
+    :root { --bg: #fff; --surface: #fff; --text: #000; --muted: #333; --line: #bbb; --accent: #000; --accent-soft: #fff; }
+    .skip, nav.toc { display: none; }
+    .summary { border: 1px solid #bbb; }
+    table { min-width: 0; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the policy</a>
+<div class="brand"><div class="wrap"><p>Qorvian Labs</p></div></div>
+
+<main id="content" class="wrap">
+<header class="title">
+  <h1>GulfWise Privacy Policy</h1>
+  <p class="meta">Effective date: 10 November 2026 &middot; Last updated: 10 November 2026</p>
+</header>
+
+<p>This policy explains how <strong>GulfWise</strong>, a salary-planning app for Android published by <strong>Qorvian Labs</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;), handles your information: what stays on your phone, what can leave it, who may process it, and how you can delete it. It describes the current beta version of the app.</p>
+
+<section class="summary" aria-labelledby="summary">
+  <h2 id="summary">The short version</h2>
+  <ul>
+    <li>Your financial records (salary, balances, transactions, bills, goals and renewal dates) are stored in an encrypted database on your phone. We have no server holding them, and we cannot see them.</li>
+    <li>GulfWise has no user accounts and no field for ID, residence-permit or passport numbers.</li>
+    <li>This version shows no ads and sells nothing, and it does not include Google&rsquo;s advertising or billing software. It connects to the internet to fetch exchange rates when you use Family transfers.</li>
+    <li>Files you choose to share or save leave GulfWise. Other apps may keep copies under their own rules.</li>
+    <li>We will update this policy before adding ads or purchases.</li>
+  </ul>
+</section>
+
+<nav class="toc" aria-labelledby="toc">
+  <h2 id="toc">Contents</h2>
+  <ol>
+    <li><a href="#stored">Information stored on your phone</a></li>
+    <li><a href="#leaves">Information that can leave your phone</a></li>
+    <li><a href="#rates">Exchange rates</a></li>
+    <li><a href="#ads">Advertising</a></li>
+    <li><a href="#purchases">Purchases</a></li>
+    <li><a href="#diagnostics">Analytics and crash information</a></li>
+    <li><a href="#notifications">Reminders and notifications</a></li>
+    <li><a href="#files">Reports, backups and links you open</a></li>
+    <li><a href="#security">How your information is protected</a></li>
+    <li><a href="#deletion">Keeping and deleting your information</a></li>
+    <li><a href="#rights">Your choices and rights</a></li>
+    <li><a href="#children">Children</a></li>
+    <li><a href="#changes">Changes to this policy</a></li>
+    <li><a href="#contact">Contact us</a></li>
+  </ol>
+</nav>
+
+<section aria-labelledby="stored">
+<h2 id="stored">1. Information stored on your phone</h2>
+  <p>What you enter into GulfWise is stored on your phone, and Qorvian Labs does not receive it:</p>
+  <ul>
+    <li><strong>Financial records:</strong> salary plan, cash balance, income, expenses, refunds, transfers, corrections, bills, loans, instalments, rent cheques, savings goals, set-aside funds, budgets and family-transfer details, including any names and notes you type.</li>
+    <li><strong>Renewal dates:</strong> names you choose for documents and their expiry dates.</li>
+    <li><strong>Settings:</strong> your country, currency, profile type (citizen, expatriate or custom), language, theme, reminder times, and app-lock, animation and sound preferences.</li>
+    <li><strong>Saved exchange rates</strong> from the rate service.</li>
+  </ul>
+  <p>Please do not type identity numbers, passwords or card numbers into names or notes. GulfWise never asks for them.</p>
+  <p>GulfWise does not request access to your location, contacts, photos, camera, microphone, SMS messages or bank accounts.</p>
+</section>
+
+<section aria-labelledby="leaves">
+<h2 id="leaves">2. Information that can leave your phone</h2>
+  <p>In the current version:</p>
+  <div class="table" role="region" aria-labelledby="leaves" tabindex="0">
+    <table>
+      <thead>
+        <tr><th scope="col">What</th><th scope="col">Who receives it</th><th scope="col">Why</th><th scope="col">When</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Currency codes (for example AED and PKR), plus your IP address as part of the connection</th>
+          <td>Frankfurter, the exchange-rate service, and Cloudflare, which serves it</td>
+          <td>To show reference exchange rates</td>
+          <td>When you open Family transfers with a receiving currency chosen, or tap Update rates</td>
+        </tr>
+        <tr>
+          <th scope="row">Encrypted backup files and, when available, PDF reports</th>
+          <td>The app or storage location you choose</td>
+          <td>To share, open or save your file</td>
+          <td>Only when you tap Share, Open or Save</td>
+        </tr>
+        <tr>
+          <th scope="row">Web address of an official or policy page</th>
+          <td>Your browser and that website</td>
+          <td>To open a page you selected</td>
+          <td>Only when you tap the link</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Android and Google Play handle their own data under Google&rsquo;s terms (see section 6). Providers may process information outside your country. We do not sell your information.</p>
+</section>
+
+<section aria-labelledby="rates">
+<h2 id="rates">3. Exchange rates</h2>
+  <p>To show reference rates, GulfWise contacts <a href="https://frankfurter.dev/">Frankfurter</a> over an encrypted connection. The request contains only currency codes, never your amounts, names or financial records. As with any internet connection, the service can technically see your IP address. Frankfurter states that it does not collect or log personal data, IP addresses or request URLs, and that its public service runs behind Cloudflare, which provides it with aggregate traffic statistics. That is the provider&rsquo;s own statement, which we have not independently verified. Everything else in GulfWise works without this connection.</p>
+</section>
+
+<section aria-labelledby="ads">
+<h2 id="ads">4. Advertising</h2>
+  <p><strong>This version shows no ads and does not include advertising software.</strong> It does not declare permission to use the Android advertising ID. If we add advertising in a later version, we will update this policy first, including what data is involved and the choices available to you.</p>
+</section>
+
+<section aria-labelledby="purchases">
+<h2 id="purchases">5. Purchases</h2>
+  <p><strong>This version sells nothing and does not include Google Play&rsquo;s billing software.</strong> GulfWise Pro features are shown as unavailable. If we offer purchases in a later version, Google Play would handle payment, and we will update this policy first to explain what purchase data is used, who receives it and how long it is kept.</p>
+</section>
+
+<section aria-labelledby="diagnostics">
+<h2 id="diagnostics">6. Analytics, crash information and Google services</h2>
+  <p>We have not added an analytics or crash-reporting service to GulfWise, and the app does not track how you use it.</p>
+  <p>GulfWise runs on Android and is distributed through Google Play, which operate independently of the app. Google Play may give us aggregated statistics, such as installs, and technical crash and performance data from people who have chosen to share usage and diagnostics with Google. Android and Google services on your phone may process data under Google&rsquo;s own terms, which we do not control. Read <a href="https://policies.google.com/privacy">Google&rsquo;s Privacy Policy</a>.</p>
+</section>
+
+<section aria-labelledby="notifications">
+  <h2 id="notifications">7. Reminders and notifications</h2>
+  <p>Payment reminders and renewal alerts are optional. They are scheduled on your phone by Android and are not sent through a server. Their text does not include amounts, names or balances, and may appear on your lock screen depending on your Android settings. You can turn them off in GulfWise or in Android&rsquo;s settings.</p>
+</section>
+
+<section aria-labelledby="files">
+<h2 id="files">8. Reports, backups and links you open</h2>
+  <p><strong>PDF reports</strong> are part of GulfWise Pro, which this version does not offer, so you cannot create them yet. When available, they are created on your phone and can contain your financial details. A report leaves the app only when you tap Share, Open or Save. <strong>Any app you share a report with or open it in may keep or upload a copy under its own rules, and we cannot delete it there.</strong> The temporary copy kept by GulfWise is deleted when you leave the report screen or create another report. If you shared or opened it, the copy is kept until the next time the app starts, so the other app can finish reading it. A copy you saved stays where you saved it.</p>
+  <p><strong>Backups</strong> are files you create and keep. They are encrypted with a passphrase you choose. We never receive the file or the passphrase, and we cannot recover a lost passphrase. If you save a backup to a cloud service, that service stores the encrypted file. GulfWise&rsquo;s data is excluded from Android&rsquo;s automatic cloud backup and device transfer.</p>
+  <p><strong>Official links</strong> in Smart Renewals, and the link to this policy, open websites in your browser. Those websites have their own privacy practices.</p>
+</section>
+
+<section aria-labelledby="security">
+<h2 id="security">9. How your information is protected</h2>
+  <ul>
+    <li>The database on your phone is encrypted with a 256-bit key held in Android&rsquo;s secure storage.</li>
+    <li>Backups use Argon2id key derivation and AES-256-GCM encryption.</li>
+    <li>The optional app lock uses your phone&rsquo;s fingerprint, face or screen lock through Android. GulfWise never receives your biometric data or PIN.</li>
+    <li>An optional setting hides GulfWise in the recent-apps screen and blocks screenshots.</li>
+    <li>Exchange-rate requests use encryption in transit.</li>
+    <li>GulfWise does not write your amounts or notes to device logs.</li>
+  </ul>
+  <p>No method of protection is perfect. Someone with control of your unlocked or compromised phone may be able to read your information, so please keep your phone secured.</p>
+</section>
+
+<section aria-labelledby="deletion">
+<h2 id="deletion">10. Keeping and deleting your information</h2>
+  <p>Information stays on your phone until you delete it. Because we do not hold your financial records, we cannot delete, restore or retrieve them for you.</p>
+  <h3>Delete all data</h3>
+  <p>Settings &rarr; Backup and restore &rarr; Delete all data removes from your phone:</p>
+  <ul>
+    <li>your financial records, renewal dates, saved exchange rates and preferences;</li>
+    <li>scheduled reminders, and any GulfWise notifications currently showing;</li>
+    <li>temporary PDF reports;</li>
+    <li>your app-lock, recent-apps, animation and sound settings.</li>
+  </ul>
+  <p>It deliberately keeps the following, which uninstalling removes:</p>
+  <ul>
+    <li>the now-empty encrypted database and its key, which the app needs to run and which unlock no records;</li>
+    <li>technical files used by Android and the software libraries in the app, which contain no financial records.</li>
+  </ul>
+  <p>This version stores no ad-consent or advertising records.</p>
+  <p>If something cannot be removed, the app tells you. If reminders cannot be cancelled first, nothing is deleted, and you can try again.</p>
+  <h3>Other ways to delete</h3>
+  <ul>
+    <li><strong>Uninstall:</strong> removes GulfWise&rsquo;s database, key, settings, scheduled reminders and temporary files from your phone.</li>
+    <li><strong>Files you keep:</strong> backups and reports you saved or shared are not affected by either option, and remain after you uninstall. Delete them where they are stored.</li>
+    <li><strong>Data held by others:</strong> data handled by Google is controlled by Google. Use your <a href="https://myaccount.google.com/">Google Account</a> controls and Google&rsquo;s policies.</li>
+  </ul>
+  <p>GulfWise has no user accounts, so there is no account to delete.</p>
+</section>
+
+<section aria-labelledby="rights">
+  <h2 id="rights">11. Your choices and rights</h2>
+  <p>You can view, correct, export and delete your records inside the app at any time. Depending on where you live, you may have legal rights over your personal data, such as access, correction, deletion or objection. We do not hold your financial records, but you can contact us with any privacy request. Requests about data held by Google should go to Google.</p>
+</section>
+
+<section aria-labelledby="children">
+  <h2 id="children">12. Children</h2>
+  <p>GulfWise is intended for adults and is not directed at children under 18. We do not knowingly collect information from children. If you have concerns about a child&rsquo;s use of GulfWise, please contact us.</p>
+</section>
+
+<section aria-labelledby="changes">
+  <h2 id="changes">13. Changes to this policy</h2>
+  <p>We will update this page if the way GulfWise handles information changes, and change the dates at the top. We will update it before adding advertising or purchases. Where a change is significant, we will also give notice in the app or on Google Play where appropriate.</p>
+</section>
+
+<section aria-labelledby="contact">
+  <h2 id="contact">14. Contact us</h2>
+  <p>For privacy questions or requests, contact Qorvian Labs, the publisher of GulfWise, at <a href="mailto:ammad172@gmail.com">ammad172@gmail.com</a>.</p>
+</section>
+</main>
+
+<footer><div class="wrap"><p>&copy; 2026 Qorvian Labs. GulfWise is an educational budgeting tool, not a bank, lender or financial adviser.</p></div></footer>
+</body>
+</html>
